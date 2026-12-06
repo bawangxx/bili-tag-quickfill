@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "B站标签快填",
+    "description": "扩展名称"
+  },
+  "extensionDescription": {
+    "message": "在B站创作中心投稿页一键批量填入标签，自动模拟回车创建蓝色标签胶囊。",
+    "description": "扩展描述"
+  }
+}

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    :root {
+      --primary: #00aeec;
+      --primary-dark: #008cc4;
+      --text: #1f2329;
+      --muted: #646a73;
+      --border: #dee0e3;
+      --bg: #ffffff;
+      --ok: #00b42a;
+      --warn: #ff7d00;
+      --err: #f53f3f;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 320px;
+      font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      padding: 14px;
+    }
+    h1 {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 10px;
+      line-height: 1.5;
+    }
+    label {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .input-wrap { position: relative; }
+    textarea {
+      width: 100%;
+      height: 230px;
+      resize: vertical;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 30px 8px 10px;
+      font-size: 13px;
+      line-height: 1.6;
+      outline: none;
+    }
+    textarea:focus { border-color: var(--primary); }
+    #clearBtn {
+      position: absolute;
+      right: 8px;
+      bottom: 8px;
+      width: 20px;
+      height: 20px;
+      padding: 0;
+      border: none;
+      border-radius: 50%;
+      background: var(--border);
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 20px;
+      cursor: pointer;
+      display: none;
+    }
+    #clearBtn:hover { background: var(--primary); color: #fff; }
+    #clearBtn.visible { display: inline-flex; align-items: center; justify-content: center; }
+    .options {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 10px 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .options label { display: inline-flex; align-items: center; gap: 4px; margin: 0; }
+    button {
+      width: 100%;
+      height: 36px;
+      border: none;
+      border-radius: 8px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { background: var(--primary-dark); }
+    button:disabled { background: #a8d8ee; cursor: not-allowed; }
+    .status {
+      margin-top: 10px;
+      font-size: 12px;
+      line-height: 1.6;
+      min-height: 18px;
+      white-space: pre-wrap;
+    }
+    .status.ok { color: var(--ok); }
+    .status.warn { color: var(--warn); }
+    .status.err { color: var(--err); }
+    .count { font-size: 11px; color: var(--muted); text-align: right; margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <h1>B站标签快填</h1>
+  <div class="sub">粘贴标签，支持逗号 / 空格 / 换行分隔；B站单稿最多 10 个标签。</div>
+
+  <label for="tagInput">标签列表</label>
+  <div class="input-wrap">
+    <textarea id="tagInput" placeholder="例如：电脑, Windows, 软件分享, 操作系统"></textarea>
+    <button id="clearBtn" type="button" title="清空标签" aria-label="清空标签">✕</button>
+  </div>
+  <div class="count" id="countTip">已识别 0 个标签</div>
+
+  <div class="options">
+    <label><input type="checkbox" id="skipDup" checked /> 自动去重</label>
+    <label><input type="checkbox" id="keepHistory" /> 记住上次内容</label>
+  </div>
+
+  <button id="fillBtn">一键填写</button>
+  <div class="status" id="status"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

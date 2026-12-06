@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隐私政策 - B站标签快填</title>
+  <style>
+    :root {
+      --text: #1f2329;
+      --muted: #646a73;
+      --border: #e5e6eb;
+      --bg: #ffffff;
+      --soft: #f7f8fa;
+      --accent: #00aeec;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+      color: var(--text);
+      background: var(--soft);
+      line-height: 1.75;
+      padding: 32px 16px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 40px 36px;
+    }
+    h1 {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      font-size: 17px;
+      font-weight: 600;
+      margin: 28px 0 12px;
+    }
+    p { margin-bottom: 12px; }
+    ul { margin: 0 0 12px 20px; }
+    li { margin-bottom: 8px; }
+    code {
+      font-family: "SFMono-Regular", Consolas, "Courier New", monospace;
+      background: var(--soft);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 1px 6px;
+      font-size: 13px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: var(--soft); font-weight: 600; }
+    .contact li { list-style: none; }
+    .contact ul { margin-left: 0; }
+    .footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 600px) {
+      body { padding: 16px 0; }
+      .container { border-radius: 0; padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>隐私政策</h1>
+    <div class="updated">扩展名称：B站标签快填　｜　最近更新日期：2026-12-05</div>
+
+    <h2>一、概述</h2>
+    <p>「B站标签快填」（以下简称“本扩展”）是一款用于在 B站创作中心投稿页面批量填写标签的浏览器扩展。我们重视你的隐私，本扩展在设计上遵循<strong>最小数据收集</strong>原则：不收集、不上传、不对外分享你的个人信息。</p>
+
+    <h2>二、我们收集哪些数据</h2>
+    <p>本扩展<strong>不收集个人身份信息</strong>，不收集健康、财务、账号凭证、个人通信、精确位置、浏览历史或用户活动等数据。</p>
+    <p>扩展在运行过程中处理的标签文本，仅用于在当前网页表单中完成填写，不会被发送到任何服务器。</p>
+
+    <h2>三、本地存储</h2>
+    <ul>
+      <li>本扩展可在你明确勾选“记住上次内容”后，将上次填入的标签文本保存在浏览器本地存储（<code>chrome.storage.local</code>）中，用于下次投稿时快速复用。</li>
+      <li>该数据仅存在于你当前设备的浏览器内，不会同步到云端，也不会被扩展开发者读取。</li>
+      <li>清除浏览器扩展数据或卸载本扩展后，上述本地记录即被删除。</li>
+    </ul>
+
+    <h2>四、网络请求与远程代码</h2>
+    <ul>
+      <li>本扩展不发起任何后台网络请求，不加载远程脚本、远程配置或远程代码。</li>
+      <li>扩展所有功能均在本地浏览器与当前 B站投稿页面内完成。</li>
+    </ul>
+
+    <h2>五、权限使用说明</h2>
+    <table>
+      <thead>
+        <tr><th>权限</th><th>用途</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>activeTab</code></td><td>点击扩展按钮时，获取当前标签页权限，仅用于在当前投稿页执行填写</td></tr>
+        <tr><td><code>scripting</code></td><td>向当前 B站投稿页注入并执行标签填写脚本</td></tr>
+        <tr><td><code>storage</code></td><td>在本地保存上次填入的标签文本，不联网</td></tr>
+        <tr><td>host 权限（member.bilibili.com）</td><td>仅在 B站创作中心页面运行，不访问其他网站</td></tr>
+      </tbody>
+    </table>
+
+    <h2>六、数据共享与出售</h2>
+    <p>本扩展不出售、不出租、不交易你的任何数据，也不会将数据用于与本功能无关的目的。</p>
+
+    <h2>七、未成年人</h2>
+    <p>本扩展面向内容创作者提供工具辅助，不针对未成年人设计，也不主动收集未成年人信息。</p>
+
+    <h2>八、政策更新</h2>
+    <p>如本扩展功能或隐私做法发生变化，我们会在本页面更新对应内容。</p>
+
+    <h2>九、联系我们</h2>
+    <div class="contact">
+      <ul>
+        <li>联系邮箱：bawangxx@qq.com</li>
+      </ul>
+    </div>
+
+    <div class="footer">本页面为「B站标签快填」浏览器扩展的隐私政策说明。</div>
+  </main>
+</body>
+</html>
